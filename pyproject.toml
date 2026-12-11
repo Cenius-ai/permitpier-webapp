@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "permitpier"
+version = "1.0.0"
+description = "Dock building permit checklist, tidal zone setback reference and inspection sign-offs (stdlib-only CLI)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+permitpier = "permitpier:main"
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4"]
+
+[tool.setuptools]
+py-modules = ["permitpier"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]

@@ -1,0 +1,3 @@
+# PermitPier runs on the Python standard library only - there is nothing to
+# install here. The file exists so `pip install -r requirements.txt` is a valid
+# no-op step in scripts; see requirements-dev.txt for the test runner.

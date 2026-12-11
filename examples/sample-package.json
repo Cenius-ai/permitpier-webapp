@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "key": "bay-dock",
+      "name": "Bay Dock",
+      "created_at": "2026-12-11T22:21:33Z",
+      "checklist": [
+        {
+          "item_id": 1,
+          "title": "Site plan showing dock location and dimensions",
+          "done": true,
+          "done_at": "2026-12-11T22:21:34Z"
+        },
+        {
+          "item_id": 2,
+          "title": "Proof of riparian or littoral ownership",
+          "done": true,
+          "done_at": "2026-12-11T22:21:34Z"
+        },
+        {
+          "item_id": 3,
+          "title": "Piling, anchor and fastener specification",
+          "done": true,
+          "done_at": "2026-12-11T22:21:34Z"
+        },
+        {
+          "item_id": 4,
+          "title": "Deck load and flotation calculations",
+          "done": true,
+          "done_at": "2026-12-11T22:21:35Z"
+        },
+        {
+          "item_id": 5,
+          "title": "Setback distance to the tidal zone line",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 6,
+          "title": "Erosion and sediment control plan",
+          "done": true,
+          "done_at": "2026-12-11T22:21:35Z"
+        },
+        {
+          "item_id": 7,
+          "title": "Electrical and utility routing approval",
+          "done": true,
+          "done_at": "2026-12-11T22:21:35Z"
+        },
+        {
+          "item_id": 8,
+          "title": "Neighbour notice and harbourmaster sign-off",
+          "done": false,
+          "done_at": null
+        }
+      ],
+      "inspections": {
+        "footings": {
+          "stage_key": "footings",
+          "inspector": "Dana Whitfield",
+          "date": "2026-11-09",
+          "signed_at": "2026-12-11T22:21:36Z"
+        },
+        "framing": {
+          "stage_key": "framing",
+          "inspector": "Dana Whitfield",
+          "date": "2026-11-17",
+          "signed_at": "2026-12-11T22:21:37Z"
+        },
+        "flotation": {
+          "stage_key": "flotation",
+          "inspector": "Ravi Chandrasekar",
+          "date": "2026-11-29",
+          "signed_at": "2026-12-11T22:21:37Z"
+        },
+        "electrical": {
+          "stage_key": "electrical",
+          "inspector": "Ravi Chandrasekar",
+          "date": "2026-12-06",
+          "signed_at": "2026-12-11T22:21:37Z"
+        }
+      }
+    },
+    {
+      "key": "kelp-point-landing",
+      "name": "Kelp Point Landing",
+      "created_at": "2026-12-11T22:21:33Z",
+      "checklist": [
+        {
+          "item_id": 1,
+          "title": "Site plan showing dock location and dimensions",
+          "done": true,
+          "done_at": "2026-12-11T22:21:35Z"
+        },
+        {
+          "item_id": 2,
+          "title": "Proof of riparian or littoral ownership",
+          "done": true,
+          "done_at": "2026-12-11T22:21:36Z"
+        },
+        {
+          "item_id": 3,
+          "title": "Piling, anchor and fastener specification",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 4,
+          "title": "Deck load and flotation calculations",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 5,
+          "title": "Setback distance to the tidal zone line",
+          "done": true,
+          "done_at": "2026-12-11T22:21:36Z"
+        },
+        {
+          "item_id": 6,
+          "title": "Erosion and sediment control plan",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 7,
+          "title": "Electrical and utility routing approval",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 8,
+          "title": "Neighbour notice and harbourmaster sign-off",
+          "done": false,
+          "done_at": null
+        }
+      ],
+      "inspections": {
+        "footings": {
+          "stage_key": "footings",
+          "inspector": "Marisol Vega",
+          "date": "2026-11-21",
+          "signed_at": "2026-12-11T22:21:38Z"
+        },
+        "framing": {
+          "stage_key": "framing",
+          "inspector": "Marisol Vega",
+          "date": "2026-12-02",
+          "signed_at": "2026-12-11T22:21:38Z"
+        }
+      }
+    },
+    {
+      "key": "gull-rock-pier",
+      "name": "Gull Rock Pier",
+      "created_at": "2026-12-11T22:21:34Z",
+      "checklist": [
+        {
+          "item_id": 1,
+          "title": "Site plan showing dock location and dimensions",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 2,
+          "title": "Proof of riparian or littoral ownership",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 3,
+          "title": "Piling, anchor and fastener specification",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 4,
+          "title": "Deck load and flotation calculations",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 5,
+          "title": "Setback distance to the tidal zone line",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 6,
+          "title": "Erosion and sediment control plan",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 7,
+          "title": "Electrical and utility routing approval",
+          "done": false,
+          "done_at": null
+        },
+        {
+          "item_id": 8,
+          "title": "Neighbour notice and harbourmaster sign-off",
+          "done": false,
+          "done_at": null
+        }
+      ],
+      "inspections": {}
+    }
+  ]
+}
