@@ -23,7 +23,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-`install.sh` provisions dependencies and seeds demo data so the app starts with something real to explore. The Full-stack app codebase (34 files) is self-contained — no external services needed to evaluate it. Top-level layout: `examples/`, `tests/`. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+`install.sh` provisions dependencies and seeds demo data so the app starts with something real to explore. The Full-stack app codebase (24 files) is self-contained — no external services needed to evaluate it. Top-level layout: `examples/`, `tests/`. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## Features
 
